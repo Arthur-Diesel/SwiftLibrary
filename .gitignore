@@ -1,0 +1,6 @@
+SwiftLibrary.http
+SwiftLibrary.sln
+bin
+obj
+appsettings.Development.json
+appsettings.json
